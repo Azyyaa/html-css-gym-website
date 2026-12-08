@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heavy Ground Gym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#top" class="logo">Heavy Ground</a>
+        <input type="checkbox" id="menu-check" class="menu-check" aria-label="Open or close the menu">
+        <label for="menu-check" class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+        <nav class="nav" id="menu">
+            <a href="#about">About</a>
+            <a href="#programs">Programs</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#trainers">Trainers</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="#join" class="btn btn-small">Join now</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="top">
+            <h1>Lift heavy.<br>Stay consistent.</h1>
+            <p class="hero-text">A no-nonsense gym for people who want to get stronger. Real equipment, real coaching, no crowds waiting for the squat rack.</p>
+            <a href="#join" class="btn">Start with a free week</a>
+
+            <!-- The barbell is built only with CSS (see style.css) -->
+            <div class="barbell" aria-hidden="true">
+                <span class="plate plate-big"></span>
+                <span class="plate plate-small"></span>
+                <span class="bar"></span>
+                <span class="plate plate-small"></span>
+                <span class="plate plate-big"></span>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+            <h2>About the gym</h2>
+            <p class="section-sub">What you get when you train with us</p>
+            <div class="about-items">
+                <div class="about-item">
+                    <span class="icon" aria-hidden="true">🏋️</span>
+                    <h3>Proper equipment</h3>
+                    <p>Five power racks, calibrated plates and dumbbells up to 60 kg.</p>
+                </div>
+                <div class="about-item">
+                    <span class="icon" aria-hidden="true">🧠</span>
+                    <h3>Smart coaching</h3>
+                    <p>Coaches fix your form and build your plan around your goals.</p>
+                </div>
+                <div class="about-item">
+                    <span class="icon" aria-hidden="true">🕔</span>
+                    <h3>Open early, close late</h3>
+                    <p>Train from 6:00 to 23:00, every day of the week.</p>
+                </div>
+                <div class="about-item">
+                    <span class="icon" aria-hidden="true">🤝</span>
+                    <h3>Friendly community</h3>
+                    <p>Beginners are welcome. Someone will always spot you.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPLIT SECTION -->
+        <section class="split">
+            <div class="split-text">
+                <h2>We know strength.</h2>
+                <p>Progress comes from simple things done every week: a good plan, heavier weights over time and enough rest. We keep the gym focused on exactly that.</p>
+                <a href="#programs" class="btn btn-light">See our programs</a>
+            </div>
+            <div class="split-visual" aria-hidden="true">
+                <span class="big-number">105</span>
+                <span class="big-label">kg bench press. Our members' favorite goal.</span>
+            </div>
+        </section>
+
+        <!-- PROGRAMS -->
+        <section class="programs" id="programs">
+            <h2>Programs</h2>
+            <p class="section-sub">Pick one and we'll help you start</p>
+            <div class="program-items">
+                <article class="program">
+                    <h3>Strength basics</h3>
+                    <p>Learn the squat, bench press and deadlift with a coach beside you.</p>
+                    <p class="program-meta">3 sessions per week, for beginners</p>
+                </article>
+                <article class="program program-featured">
+                    <h3>Build muscle</h3>
+                    <p>A split routine with progressive overload and a simple food guide.</p>
+                    <p class="program-meta">4 sessions per week, for all levels</p>
+                </article>
+                <article class="program">
+                    <h3>Get lean</h3>
+                    <p>Strength training with short conditioning blocks to burn fat and keep muscle.</p>
+                    <p class="program-meta">4 sessions per week, for all levels</p>
+                </article>
+            </div>
+            <a href="pricing.html" class="btn btn-dark prices-btn">See membership prices</a>
+        </section>
+
+        <!-- SCHEDULE -->
+        <section class="schedule" id="schedule">
+            <h2>Weekly schedule</h2>
+            <p class="section-sub">Group sessions run all week. The gym floor is always open.</p>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Day</th><th>Morning, 7:00</th><th>Evening, 18:30</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Monday</td><td>Squat clinic</td><td>Strength basics</td></tr>
+                        <tr><td>Tuesday</td><td>Mobility</td><td>Build muscle: push</td></tr>
+                        <tr><td>Wednesday</td><td>Deadlift clinic</td><td>Get lean</td></tr>
+                        <tr><td>Thursday</td><td>Mobility</td><td>Build muscle: pull</td></tr>
+                        <tr><td>Friday</td><td>Bench clinic</td><td>Strength basics</td></tr>
+                        <tr><td>Saturday</td><td>Open training</td><td>Get lean</td></tr>
+                        <tr><td>Sunday</td><td>Rest day</td><td>Rest day</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- TRAINERS -->
+        <section class="trainers" id="trainers">
+            <h2>The trainers</h2>
+            <p class="section-sub">The people who will coach you</p>
+            <div class="trainer-items">
+                <div class="trainer">
+                    <span class="avatar" aria-hidden="true">AK</span>
+                    <h3>Alex Kane</h3>
+                    <p class="role">Head coach</p>
+                    <p>Powerlifter for 12 years. Teaches the big three lifts.</p>
+                </div>
+                <div class="trainer">
+                    <span class="avatar" aria-hidden="true">MR</span>
+                    <h3>Maya Ross</h3>
+                    <p class="role">Nutrition coach</p>
+                    <p>Helps you eat for your goal without strict diets.</p>
+                </div>
+                <div class="trainer">
+                    <span class="avatar" aria-hidden="true">DS</span>
+                    <h3>Dan Stone</h3>
+                    <p class="role">Bodybuilding coach</p>
+                    <p>Builds muscle plans and checks your technique.</p>
+                </div>
+                <div class="trainer">
+                    <span class="avatar" aria-hidden="true">LW</span>
+                    <h3>Lena Wood</h3>
+                    <p class="role">Mobility coach</p>
+                    <p>Keeps you moving well and lifting without pain.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials">
+            <h2>What members say</h2>
+            <p class="section-sub">Short stories from the gym floor</p>
+            <div class="quote-items">
+                <blockquote>
+                    <p>I started with an empty bar. Six months later I am squatting my bodyweight.</p>
+                    <footer>Sara, member for 7 months</footer>
+                </blockquote>
+                <blockquote>
+                    <p>Nobody judges you here. The coaches actually watch your form and correct it.</p>
+                    <footer>Tom, member for 1 year</footer>
+                </blockquote>
+                <blockquote>
+                    <p>I came back after a long break and the plan took me back slowly and safely.</p>
+                    <footer>Ilya, member for 3 months</footer>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq">
+            <h2>Questions</h2>
+            <p class="section-sub">Click a question to open the answer</p>
+            <details>
+                <summary>I have never trained. Can I join?</summary>
+                <p>Yes. Our Strength basics program is made for beginners, and a coach will show you every exercise.</p>
+            </details>
+            <details>
+                <summary>Do I need to bring anything?</summary>
+                <p>Bring a towel, a water bottle and comfortable shoes. We provide everything else.</p>
+            </details>
+            <details>
+                <summary>Can I cancel any time?</summary>
+                <p>Yes. Monthly memberships have no contract and can be stopped at the end of any month.</p>
+            </details>
+            <details>
+                <summary>Is the free week really free?</summary>
+                <p>Yes. No card is needed. You can train, meet the coaches and decide afterwards.</p>
+            </details>
+        </section>
+
+        <!-- JOIN -->
+        <section class="join" id="join">
+            <h2>Your first week is free.</h2>
+            <p>Come in, meet a coach and try the gym. No card needed.</p>
+            <a href="mailto:hello@heavyground.example" class="btn">Book your free week</a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Heavy Ground Gym</p>
+        <p>Open every day, 6:00 to 23:00</p>
+    </footer>
+
+</body>
+</html>
